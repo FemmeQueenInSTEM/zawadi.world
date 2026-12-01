@@ -1,0 +1,102 @@
+body {
+  background-color: black;
+  background-image:
+    linear-gradient(to bottom, transparent 0%, transparent 50%, black 100%),
+    url("./speaking/background.jpg");
+  background-position: top;
+  background-repeat: no-repeat;
+  background-size: auto 50svh;
+
+  min-height: 100svh;
+}
+
+main {
+  margin-top: 35svh;
+  padding: 0 5% 32px;
+  max-width: 1000px;
+}
+
+h1 {
+  font-size: 2.5em;
+
+  @media screen and (min-width: 768px) {
+    font-size: 3em;
+  }
+}
+
+h2 {
+  font-size: 2.5em;
+
+  @media screen and (min-width: 768px) {
+    font-size: 2.75em;
+  }
+}
+
+.bio {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 64px;
+}
+
+.button {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 8px 16px;
+
+  border: 2px solid currentColor;
+  border-radius: 6px;
+
+  text-align: center;
+  text-decoration: none;
+  font-size: 1.5rem;
+
+  color: white;
+}
+
+.talks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  a {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    img {
+      width: 100%;
+    }
+
+    div {
+      padding: 0 8px;
+    }
+
+    h3 {
+      font-size: 1.5rem;
+    }
+
+    p {
+      font-weight: bold;
+    }
+
+    &:hover h3 {
+      text-decoration: underline;
+    }
+  }
+
+  @media screen and (min-width: 768px) {
+    a {
+      flex-direction: row;
+
+      img {
+        max-width: 30%;
+      }
+    }
+  }
+}
