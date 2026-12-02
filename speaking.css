@@ -64,6 +64,11 @@ h2 {
   gap: 8px;
 
   a {
+    &,
+    &:visited {
+      color: white;
+    }
+
     text-decoration: none;
     display: flex;
     flex-direction: column;
